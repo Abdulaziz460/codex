@@ -15,3 +15,4 @@ trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 10080
 trustPolicyExclude: []
 allowBuilds: {}
+trustLockfile: true
